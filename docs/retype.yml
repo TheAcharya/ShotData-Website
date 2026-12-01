@@ -8,6 +8,7 @@ title: " - Shot Data for Final Cut Pro"
 branding:
   title: Shot Data
   logo: static/logo.png
+  baseColor: "#db326b"
 
 favicon: static/favicon.ico
 
