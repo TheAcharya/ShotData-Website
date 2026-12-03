@@ -1,6 +1,6 @@
 input: .
 output: .retype
-url: http://shotdata.theacharya.co
+url: http://dreamsequence.theacharya.co
 
 meta:
 title: " - Shot Data for Final Cut Pro"
@@ -63,4 +63,4 @@ footer:
     link: license.md
     icon: law
     
-poweredByRetype: false
+poweredByRetype: true
