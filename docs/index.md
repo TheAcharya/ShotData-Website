@@ -38,14 +38,14 @@ The shot list database creation application crafted for [Final Cut Pro](https://
 
 ??? video "Extract a Shot List"
 
-    <video class="sd-videojs" controls playsinline preload="auto" width="1920">
+    <video class="docs-videojs" controls playsinline preload="auto" width="1920">
       <source src="/assets/sd-extract-a-shot-list-02.mp4" type="video/mp4">
     Your browser does not support the video tag.
     </video>
 
 ??? video "Notion Queue"
 
-    <video class="sd-videojs" controls playsinline preload="auto" width="1920">
+    <video class="docs-videojs" controls playsinline preload="auto" width="1920">
       <source src="/assets/sd-notion-queue-in-action-02.mp4" type="video/mp4">
     Your browser does not support the video tag.
     </video>
