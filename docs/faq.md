@@ -120,7 +120,7 @@ No. **Shot Data** uploads shot lists to [Notion](https://www.notion.com/) only. 
 
 Should you need a destination other than Notion, the `CSV` Extraction Format is the provision for that: a local, standards-compliant data set you can take wherever your pipeline requires.
 
-## Was AI and LLMs used in the development of Shot Data?
+## Were AI and LLMs used in the development of Shot Data?
 
 Yes, though the extent varied across different parts of the application. The underlying engine, [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit), which handles the parsing and shot extracting logic that powers **Shot Data**, was developed with substantial assistance from various large language models throughout its creation.
 
