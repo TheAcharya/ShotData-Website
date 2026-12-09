@@ -2,9 +2,9 @@
 title: "License"
 icon: octicons/law-24
 ---
-# Shot Data End User License Agreement
+# Shot Data End User Licence Agreement
 
-Copyright (c) 2026 The Acharya
+Copyright (c) 2027 The Acharya
 
 ## Shot Data
 
@@ -65,4 +65,4 @@ Feel free to reach out if you have any questions or issues with the downloaded s
 
 ---
 
-Last updated: 5th August 2026
+Last updated: 10th December 2026
