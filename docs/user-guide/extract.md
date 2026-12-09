@@ -4,7 +4,7 @@ icon: octicons/home-24
 ---
 # Extract
 
-![Extract Window](/assets/sd-main.png)
+![](/assets/sd-main.png)
 /// caption
 Extract Window
 ///
@@ -15,7 +15,7 @@ Following the creation of your [Configuration](/user-guide/configurations), choo
 
 ## Scene Number
 
-![Extract Window](/assets/sd-main-02.png)
+![](/assets/sd-main-02.png)
 /// caption
 Extract Window
 ///
@@ -29,7 +29,7 @@ The value is the same `Scene Number` stored under [General → File](/user-guide
 
 ## Drag and Drop
 
-![Extract Window](/assets/sd-main-01.gif)
+![](/assets/sd-main-01.gif)
 /// caption
 Extract Window
 ///

@@ -14,7 +14,7 @@ social:
 
 ## Configuration Setup
 
-![Create Configuration for Shot List](/assets/sd-extract-a-shot-list-01.gif)
+![](/assets/sd-extract-a-shot-list-01.gif)
 /// caption
 Create Configuration for Shot List
 ///

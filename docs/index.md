@@ -53,32 +53,32 @@ The shot list database creation application crafted for [Final Cut Pro](https://
 
 ## Screenshot
 
-![Main Extract Window](/assets/sd-main.png)
+![](/assets/sd-main.png)
 /// caption
 Main Extract Window
 ///
 
-![Notion Queue Window](/assets/sd-notion-queue.png)
+![](/assets/sd-notion-queue.png)
 /// caption
 Notion Queue Window
 ///
 
-![General Settings](/assets/sd-general-settings.png)
+![](/assets/sd-general-settings.png)
 /// caption
 General Settings
 ///
 
-![Configuration Settings](/assets/sd-configuration-settings.png)
+![](/assets/sd-configuration-settings.png)
 /// caption
 Configuration Settings
 ///
 
-![Database Settings](/assets/sd-database-settings.png)
+![](/assets/sd-database-settings.png)
 /// caption
 Database Settings
 ///
 
-![Notion Template Demo](/assets/sd-notion-template-demo.gif)
+![](/assets/sd-notion-template-demo.gif)
 /// caption
 Notion Template Demo
 ///

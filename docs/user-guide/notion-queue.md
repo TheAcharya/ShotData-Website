@@ -4,7 +4,7 @@ icon: octicons/upload-24
 ---
 # Notion Queue
 
-![Notion Queue Window](/assets/sd-notion-queue.png)
+![](/assets/sd-notion-queue.png)
 /// caption
 Notion Queue Window
 ///
@@ -29,7 +29,7 @@ The table columns are:
 
 When you need to extract several timelines before uploading, choose `Notion (No Upload)` under [General → File](/user-guide/general/#extraction-format). Each extract is saved to your [Export Folder](/user-guide/general/#export-folder). Notion Queue then lists those shot lists so you can assign destinations and upload when ready.
 
-![Notion Queue](/assets/sd-notion-queue-01.gif)
+![](/assets/sd-notion-queue-01.gif)
 /// caption
 Notion Queue
 ///
@@ -50,7 +50,7 @@ Notion Queue
 
 If shot-list folders already exist in an Export Destination — for example after copying them to another Mac — press `Load from Export Destination` to scan and list them.
 
-![Load from Export Destination](/assets/sd-notion-queue-02.gif)
+![](/assets/sd-notion-queue-02.gif)
 /// caption
 Load from Export Destination
 ///
@@ -64,7 +64,7 @@ You can drag specific extraction folders onto Notion Queue to list only those sh
 
 Dropping folders clears the current Queue list, then scans the dropped folders.
 
-![Drag and Drop to Queue Window](/assets/sd-notion-queue-03.gif)
+![](/assets/sd-notion-queue-03.gif)
 /// caption
 Drag and Drop to Queue Window
 ///

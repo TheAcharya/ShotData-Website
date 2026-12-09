@@ -4,7 +4,7 @@ icon: octicons/server-24
 ---
 # Database Settings
 
-![Database Settings](/assets/sd-database-settings.png)
+![](/assets/sd-database-settings.png)
 /// caption
 Database Settings
 ///
@@ -13,7 +13,7 @@ Database Settings
 
 ## Creating a Notion Database Profile
 
-![Create Notion Profile](/assets/sd-database-settings_01.png)
+![](/assets/sd-database-settings_01.png)
 /// caption
 Create Notion Profile
 ///
@@ -51,7 +51,7 @@ Create Notion Profile
 
 ## Upload Threads
 
-![Upload Threads](/assets/sd-database-settings_02.png)
+![](/assets/sd-database-settings_02.png)
 /// caption
 Upload Threads
 ///

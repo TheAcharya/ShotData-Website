@@ -12,7 +12,7 @@ That said, this website is ready when you need it: answers to common questions, 
 
 ## Install
 
-![Shot Data's Mac App Store Page](/assets/sd-install.png)
+![](/assets/sd-install.png)
 /// caption
 Shot Data's Mac App Store Page
 ///
@@ -33,7 +33,7 @@ Shot Data's Mac App Store Page
 
 It is imperative to review Shot Data’s Onboarding information and instructions to familiarise yourself with its key features and perform necessary initial steps before using the application.
 
-![Shot Data's Onboarding Screen](/assets/sd-onboarding.gif)
+![](/assets/sd-onboarding.gif)
 /// caption
 Shot Data's Onboarding Screen
 ///
