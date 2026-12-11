@@ -4,6 +4,19 @@ icon: octicons/project-roadmap-24
 ---
 # Release Notes
 
+### 1.0.2 (4)
+
+**🎉 Released:**
+
+- 12th December 2026
+
+**🔨 Improvements:**
+
+- Updated URLs
+- Updated Shot Data Website
+
+---
+
 ### 1.0.1 (3)
 
 **🎉 Released:**
