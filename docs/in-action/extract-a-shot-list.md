@@ -27,7 +27,7 @@ Create Configuration for Shot List
 6. Return to Configurations to [Update Active Configuration](/user-guide/configurations/#update-active-configuration).
 
 !!! info "Info"
-    This walkthrough extracts and uploads in one run. The app default is `Notion (No Upload)`, which writes a local Notion JSON manifest and PNGs only. `CSV` extracts are local only and do not appear in [Notion Queue](/user-guide/notion-queue). To extract first and upload later, see [Notion Queue](/in-action/notion-queue). Extraction begins as soon as a valid timeline is received.
+    This walkthrough extracts and uploads in one run. The app default is `Notion (No Upload)`, which writes a local Notion JSON manifest and PNGs only. `CSV` extracts are local only and do not appear in [Notion Queue](/user-guide/notion-queue). To extract first and upload later, see also [Notion Queue](/in-action/notion-queue). Extraction begins as soon as a valid timeline is received.
 
 ## Final Cut Pro to Shot List
 
@@ -39,7 +39,7 @@ Your browser does not support the video tag.
 <br>
 
 1. Drag and drop your `.fcpxml` or `.fcpxmld` file onto [Extract](/user-guide/extract), or drag a timeline / compound clip from Final Cut Pro.
-2. **Shot Data** will begin the extraction. If it cannot open the source stills, `Choose Media Folder` will appear — see [Choose Media Folder](/user-guide/extract#choose-media-folder).
+2. **Shot Data** will begin the extraction. If it cannot open the source stills, `Choose Media Folder` will appear — see also [Extract › Choose Media Folder](/user-guide/extract#choose-media-folder).
 3. Extract runs to completion, then upload shows `Upload (n/total)`.
 4. **Shot Data** will write one PNG per shot and a Notion manifest into a uniquely named folder in your Export Destination, then upload that shot list to Notion.
 5. When the run finishes, press `Open Notion Database` to view the uploaded shot list, and `Show in Finder` to review the PNGs and manifest.

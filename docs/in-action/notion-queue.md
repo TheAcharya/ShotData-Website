@@ -27,7 +27,7 @@ Create Notion Profile
 6. Return to Configurations to [Update Active Configuration](/user-guide/configurations/#update-active-configuration).
 
 !!! info "Info"
-    Your Notion database title (key) column must already be named `Shot ID` and must use Notion’s **Title** property type. **Shot Data** will not create that column for you. You choose a Database Profile as the **Upload Destination** on each Queue row, not as Extraction Format. CSV extracts are local only and do not appear in Notion Queue. To extract and upload in one run, see [Extract a Shot List](/in-action/extract-a-shot-list).
+    Your Notion database title (key) column must already be named `Shot ID` and must use Notion’s **Title** property type. **Shot Data** will not create that column for you. You choose a Database Profile as the **Upload Destination** on each Queue row, not as Extraction Format. CSV extracts are local only and do not appear in Notion Queue. To extract and upload in one run, see also [Extract a Shot List](/in-action/extract-a-shot-list).
 
 ## Extract First, Upload Later
 
@@ -38,7 +38,7 @@ Your browser does not support the video tag.
 
 <br>
 
-1. Extract your timelines on [Extract](/user-guide/extract). See [Extract a Shot List](/in-action/extract-a-shot-list).
+1. Extract your timelines on [Extract](/user-guide/extract). See also [Extract a Shot List](/in-action/extract-a-shot-list).
 2. Open [Notion Queue](/user-guide/notion-queue). For each row, choose an Upload Destination.
 3. Press `Start Upload` to begin. Press `Stop` to cancel an upload in progress.
 

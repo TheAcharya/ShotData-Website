@@ -44,7 +44,7 @@ Notion Queue
     Uploads run one shot list after another. Within each list, **Shot Data** uploads rows concurrently according to Upload Threads in [Databases](/user-guide/databases). Speed depends on your network and Notion.
 
 !!! info "Info"
-    Your Notion database title (key) column must already be named `Shot ID`. **Shot Data** will not create that column for you. See [Databases](/user-guide/databases) and the [Notion Prerequisite](/database/notion-prerequisite).
+    Your Notion database title (key) column must already be named `Shot ID`. **Shot Data** will not create that column for you. See also [Databases](/user-guide/databases) and the [Notion Prerequisite](/database/notion-prerequisite).
 
 ## Scenario 2 - Load Existing Extracts
 

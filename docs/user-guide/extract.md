@@ -44,7 +44,7 @@ Extraction begins as soon as a valid timeline is received, provided an Export Fo
     **Shot Data** processes one FCPXML timeline per action. If multiple items are offered at once, only the first item is used.
 
 !!! info "Info"
-    Extract is intended for primary-spine still-image timelines. If **Shot Data** cannot open the source stills, it will ask you to `Choose Media Folder` before writing PNGs — see [Choose Media Folder](#choose-media-folder).
+    Extract is intended for primary-spine still-image timelines. If **Shot Data** cannot open the source stills, it will ask you to `Choose Media Folder` before writing PNGs — see also [Choose Media Folder](#choose-media-folder).
 
 !!! info "Info"
     On macOS, dropping an FCPXML onto the Dock icon does not always bring **Shot Data** to the front. If the window stays in the background, click the app icon to restore it.
@@ -62,7 +62,7 @@ The panel message is `Original media, a Final Cut Pro library, or an enclosing f
 If the first choice does not unlock every still, **Shot Data** offers `Choose Another Folder` or `Cancel Extract`. Closing the panel or pressing `Cancel Extract` stops the extraction cleanly — it is not treated as a hard failure.
 
 !!! info "Info"
-    The [Export Folder](/user-guide/general/#export-folder) bookmark does not automatically cover source media. A media-folder grant is session-only for that extract and is not saved under [General](/user-guide/general). If stills remain unreadable, see [Troubleshooting](/troubleshooting#prompted-to-choose-a-media-folder-stills-cannot-be-read).
+    The [Export Folder](/user-guide/general/#export-folder) bookmark does not automatically cover source media. A media-folder grant is session-only for that extract and is not saved under [General](/user-guide/general). If stills remain unreadable, see also [Troubleshooting](/troubleshooting#prompted-to-choose-a-media-folder-stills-cannot-be-read).
 
 ## Extract and Upload
 

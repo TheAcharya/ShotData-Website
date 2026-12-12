@@ -38,7 +38,7 @@ You will see this when:
 On [Extract](/user-guide/extract), click the folder control in the footer, or open [General Settings](/user-guide/general) → `File` and choose a destination under `Export Destination`. Select a folder you can write to (for example on your Mac, an external drive, or a mounted network volume). Confirm the footer no longer shows `Please select!` — it should display the folder name — then provide your timeline again.
 
 !!! info "Info"
-    The export folder is remembered with a security-scoped bookmark. **Shot Data** does not store a plain file path as the source of truth. If the volume is disconnected later, see [Missing Folder!](#export-folder-shows-missing-folder).
+    The export folder is remembered with a security-scoped bookmark. **Shot Data** does not store a plain file path as the source of truth. If the volume is disconnected later, see also [Missing Folder!](#export-folder-shows-missing-folder).
 
 ## Export Folder shows “Missing Folder!”
 
@@ -89,7 +89,7 @@ If the first choice does not unlock every still, **Shot Data** shows the same `C
 !!! info "Info"
     The [Export Folder](/user-guide/general/#export-folder) bookmark does not automatically cover source media. A media-folder grant is session-only for that extract and is not saved as a setting. **Shot Data** will not skip unreadable stills.
 
-See also [Choose Media Folder](/user-guide/extract#choose-media-folder) on Extract, and [Shot Data does not appear under Files and Folders privacy](#shot-data-does-not-appear-under-files-and-folders-privacy).
+See also [Extract › Choose Media Folder](/user-guide/extract#choose-media-folder) on Extract, and [Shot Data does not appear under Files and Folders privacy](#shot-data-does-not-appear-under-files-and-folders-privacy).
 
 ## Extraction fails on video, Motion templates, titles, or other non-stills
 
@@ -124,10 +124,10 @@ Typical error messages:
 
 | Message | What to do |
 |---------|------------|
-| `Could not parse a Notion database ID from the URL.` | Paste the full Database URL from your duplicated Notion database — see [Notion Prerequisite](/database/notion-prerequisite#obtain-your-database-url). |
+| `Could not parse a Notion database ID from the URL.` | Paste the full Database URL from your duplicated Notion database — see also [Notion Prerequisite](/database/notion-prerequisite#obtain-your-database-url). |
 | `Notion database must have a title property named "Shot ID". Use the Shot Data Notion template, or rename the title column to "Shot ID".` | Duplicate the [Shot Data Notion Template](/user-guide/databases/#notion-template), or rename the database’s title (key) column to `Shot ID`. **Shot Data** will not create that column. |
 | `Notion database column "Shot ID" exists but is not the title (key) property. Rename the database title column to "Shot ID".` | In Notion, make sure `Shot ID` is the **Title** property — not a text, select, or other type. |
-| `Notion API 401: …` / `Notion API 403: …` (or similar) | Check the Integration Token and that the integration is connected to the database in Notion (Connections). See [Notion Prerequisite](/database/notion-prerequisite#obtain-your-integration-token). |
+| `Notion API 401: …` / `Notion API 403: …` (or similar) | Check the Integration Token and that the integration is connected to the database in Notion (Connections). See also [Notion Prerequisite](/database/notion-prerequisite#obtain-your-integration-token). |
 | `Notion API 404: …` (or similar) | The Database URL may point at the wrong page, or the integration cannot see that database yet — reconnect Connections and copy the URL again. |
 | `Database has no data_sources — reconnect the integration and retry` | Open the database in Notion, reconnect the integration under Connections, then run `Test Connection` again. |
 
@@ -144,7 +144,7 @@ See also [Databases](/user-guide/databases) and [Notion upload fails / Shot ID e
 
 When uploading to Notion (during extract or from [Notion Queue](/user-guide/notion-queue)), check:
 
-1. Open your [Database Profile](/user-guide/databases), confirm the Integration Token and Database URL, then click `Test Connection` — fix any red status before you extract or queue an upload. See [Notion Prerequisite](/database/notion-prerequisite) and [Test Connection shows a red status](#test-connection-shows-a-red-status).
+1. Open your [Database Profile](/user-guide/databases), confirm the Integration Token and Database URL, then click `Test Connection` — fix any red status before you extract or queue an upload. See also [Notion Prerequisite](/database/notion-prerequisite) and [Test Connection shows a red status](#test-connection-shows-a-red-status).
 2. The Notion database title (key) column is named `Shot ID` and uses Notion’s **Title** property type. **Shot Data** will not create that column. Typical messages:
    - `Could not parse a Notion database ID from the URL.`
    - `Notion database must have a title property named "Shot ID". Use the Shot Data Notion template, or rename the title column to "Shot ID".`
@@ -182,7 +182,7 @@ Named configurations must be unique. If a configuration with the same name alrea
 
 Choose a different name. The built-in `Default` configuration cannot be saved as a named file, renamed, or deleted.
 
-See [Configurations](/user-guide/configurations).
+See also [Configurations](/user-guide/configurations).
 
 ## Configurations shows a “Changed” badge
 
