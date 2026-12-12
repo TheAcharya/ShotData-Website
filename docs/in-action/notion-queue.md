@@ -27,7 +27,7 @@ Create Notion Profile
 6. Return to Configurations to [Update Active Configuration](/user-guide/configurations/#update-active-configuration).
 
 !!! info "Info"
-    Your Notion database title (key) column must already be named `Shot ID` and must use Notion’s **Title** property type. **Shot Data** will not create that column for you. You choose a Database Profile as the **Upload Destination** on each Queue row, not as Extraction Format. CSV extracts are local only and do not appear in Notion Queue. To extract and upload in one run, see also [Extract a Shot List](/in-action/extract-a-shot-list).
+    Your Notion database title (key) column must already be named `Shot ID` and must use Notion’s `Title` property type. **Shot Data** will not create that column for you. You choose a Database Profile as the `Upload Destination` on each Queue row, not as Extraction Format. CSV extracts are local only and do not appear in Notion Queue. To extract and upload in one run, see also [Extract a Shot List](/in-action/extract-a-shot-list).
 
 ## Extract First, Upload Later
 

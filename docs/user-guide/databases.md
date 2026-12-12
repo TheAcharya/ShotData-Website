@@ -19,7 +19,7 @@ Create Notion Profile
 ///
 
 !!! info "Info"
-    Duplicate the [Shot Data Notion Template](#notion-template) first. Your database title (key) column must be named `Shot ID` and must use Notion’s **Title** property type. **Shot Data** will not create that column for you.
+    Duplicate the [Shot Data Notion Template](#notion-template) first. Your database title (key) column must be named `Shot ID` and must use Notion’s `Title` property type. **Shot Data** will not create that column for you.
 
 1. Click the `+` button to create a Database Profile.
 2. Enter a Profile Name.

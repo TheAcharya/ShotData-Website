@@ -70,7 +70,7 @@ Apple provides a mechanism for requesting refunds on App Store purchases. Please
 
 ## What kind of timelines are supported in Shot Data?
 
-**Shot Data** can take Projects and Compound Clips as FCPXML / FCPXMLD input. Extraction only covers the **primary timeline** (primary spine), and only **still images** on that spine are supported. Video clips, Motion templates, titles/generators, and primary-spine audio are not extracted. Connected and secondary lanes are ignored.
+**Shot Data** can take Projects and Compound Clips as FCPXML / FCPXMLD input. Extraction only covers the primary timeline (primary spine), and only still images on that spine are supported. Video clips, Motion templates, titles/generators, and primary-spine audio are not extracted. Connected and secondary lanes are ignored.
 
 ## Why is there no Workflow Extension for Shot Data?
 

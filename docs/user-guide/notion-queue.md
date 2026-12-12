@@ -15,13 +15,13 @@ The table columns are:
 
 | Column | Meaning |
 |---|---|
-| **Name** | Manifest name. Hover to see `Timeline Name - Date - Shots` from `result.json`. |
-| **Shots** | Shot count from `result.json`. |
-| **Upload Destination** | The Notion [Database Profile](/user-guide/databases) for that row, or `No Upload`. |
-| **Status** | Idle (`-`), uploading (`Upload (n/total)`), Uploaded, or Failed. |
+| `Name` | Manifest name. Hover to see `Timeline Name - Date - Shots` from `result.json`. |
+| `Shots` | Shot count from `result.json`. |
+| `Upload Destination` | The Notion [Database Profile](/user-guide/databases) for that row, or `No Upload`. |
+| `Status` | Idle (`-`), uploading (`Upload (n/total)`), Uploaded, or Failed. |
 
 !!! info "Info"
-    Only **Notion** extracts appear in Notion Queue. CSV extracts are local only and are not listed.
+    Only Notion extracts appear in Notion Queue. CSV extracts are local only and are not listed.
 
 **Shot Data**'s Notion Queue accommodates three common scenarios.
 

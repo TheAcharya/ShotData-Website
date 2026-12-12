@@ -9,7 +9,7 @@ icon: octicons/gear-24
 General Settings
 ///
 
-General Settings has two tabs: **File** and **Notifications**.
+General Settings has two tabs: `File` and `Notifications`.
 
 ## Export Destination
 
@@ -28,14 +28,14 @@ If no folder has been chosen, **Shot Data** will display `Please select!`. If th
 
 Select your desired Folder Format.
 
-- **Short**
-- **Medium** <span class="md-badge">Default</span>
-- **Long**
+- `Short`
+- `Medium` <span class="md-badge">Default</span>
+- `Long`
 
 Each extraction is saved within a uniquely named subfolder inside your chosen export destination. The folder name includes timeline details and a timestamp so earlier shot lists are not overwritten.
 
 !!! info "Info"
-    `Folder Format` lives under General → File only. It is not shown on the Extract footer.
+    `Folder Format` lives under `General` → `File` only. It is not shown on the Extract footer.
 
 ## Extraction Options
 
@@ -43,9 +43,9 @@ Each extraction is saved within a uniquely named subfolder inside your chosen ex
 
 Select your desired Extraction Format.
 
-- **Notion (No Upload)** <span class="md-badge">Default</span> — writes a local Notion JSON manifest and PNGs
-- **CSV** — writes a local CSV manifest and PNGs
-- **Database Profiles** — extract and upload to a [Notion database profile](/user-guide/databases) you have created
+- `Notion (No Upload)` <span class="md-badge">Default</span> — writes a local Notion JSON manifest and PNGs
+- `CSV` — writes a local CSV manifest and PNGs
+- `Database Profiles` — extract and upload to a [Notion database profile](/user-guide/databases) you have created
 
 `Extraction Format` also appears in the black footer on [Extract](/user-guide/extract).
 
@@ -98,9 +98,9 @@ Notification Settings
 
 Select your desired Notification Frequency.
 
-- **Never**
-- **When Export Finishes** <span class="md-badge">Default</span>
-- **Each Report Step**
+- `Never`
+- `When Export Finishes` <span class="md-badge">Default</span>
+- `Each Report Step`
 
 !!! info "Info"
     `When Export Finishes` notifies you when the run completes. `Each Report Step` also sends intermediate progress notifications during extraction and upload.

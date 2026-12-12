@@ -42,7 +42,7 @@ On [Extract](/user-guide/extract), click the folder control in the footer, or op
 
 ## Export Folder shows “Missing Folder!”
 
-The footer (and General → File) shows `Missing Folder!` when a previously chosen destination can no longer be resolved — for example the drive was ejected, the network volume is offline, or the folder was moved or deleted.
+The footer (and `General` → `File`) shows `Missing Folder!` when a previously chosen destination can no longer be resolved — for example the drive was ejected, the network volume is offline, or the folder was moved or deleted.
 
 Reconnect the drive or volume if it was disconnected, then click the folder control and choose the destination again (or a new one). Right-click the folder control and choose `Clear Path` if you need to remove the old selection first, then pick a folder again.
 
@@ -56,7 +56,7 @@ Set a Scene Number under [General → File](/user-guide/general/#scene-number), 
 
 When an extraction does not finish successfully, **Shot Data** shows `Failed to extract completely`.
 
-- Press `Show Error Details` on the alert, **or**
+- Press `Show Error Details` on the alert, or
 - Press `Show Error Details` in the progress footer on Extract
 
 This opens the `Failed Tasks` window with the file path and the error message for each failure. Hover a truncated cell to see the full text. Use that message when searching this page or when contacting support.
@@ -98,9 +98,9 @@ See also [Extract › Choose Media Folder](/user-guide/extract#choose-media-fold
 Failed to extract completely
 ///
 
-**Shot Data** only extracts the FCPXML **primary timeline** (primary spine). Connected clips and secondary lanes are ignored.
+**Shot Data** only extracts the FCPXML primary timeline (primary spine). Connected clips and secondary lanes are ignored.
 
-Only **still images** on that primary timeline are supported. Extraction will fail (or skip unsupported items by throwing) when the primary spine includes things such as:
+Only still images on that primary timeline are supported. Extraction will fail (or skip unsupported items by throwing) when the primary spine includes things such as:
 
 - Video clips
 - Motion templates / titles / generators
@@ -118,7 +118,7 @@ Provide one timeline at a time.
 
 On [Databases](/user-guide/databases), after you enter an Integration Token and Database URL, click `Test Connection` before you save or extract.
 
-A **green** tick means **Shot Data** can reach the database and the title (key) property is named `Shot ID`. A **red** status means the profile is not ready yet — read the message beside the icon.
+A green tick means **Shot Data** can reach the database and the title (key) property is named `Shot ID`. A red status means the profile is not ready yet — read the message beside the icon.
 
 Typical error messages:
 
@@ -126,7 +126,7 @@ Typical error messages:
 |---------|------------|
 | `Could not parse a Notion database ID from the URL.` | Paste the full Database URL from your duplicated Notion database — see also [Notion Prerequisite](/database/notion-prerequisite#obtain-your-database-url). |
 | `Notion database must have a title property named "Shot ID". Use the Shot Data Notion template, or rename the title column to "Shot ID".` | Duplicate the [Shot Data Notion Template](/user-guide/databases/#notion-template), or rename the database’s title (key) column to `Shot ID`. **Shot Data** will not create that column. |
-| `Notion database column "Shot ID" exists but is not the title (key) property. Rename the database title column to "Shot ID".` | In Notion, make sure `Shot ID` is the **Title** property — not a text, select, or other type. |
+| `Notion database column "Shot ID" exists but is not the title (key) property. Rename the database title column to "Shot ID".` | In Notion, make sure `Shot ID` is the `Title` property — not a text, select, or other type. |
 | `Notion API 401: …` / `Notion API 403: …` (or similar) | Check the Integration Token and that the integration is connected to the database in Notion (Connections). See also [Notion Prerequisite](/database/notion-prerequisite#obtain-your-integration-token). |
 | `Notion API 404: …` (or similar) | The Database URL may point at the wrong page, or the integration cannot see that database yet — reconnect Connections and copy the URL again. |
 | `Database has no data_sources — reconnect the integration and retry` | Open the database in Notion, reconnect the integration under Connections, then run `Test Connection` again. |
@@ -145,7 +145,7 @@ See also [Databases](/user-guide/databases) and [Notion upload fails / Shot ID e
 When uploading to Notion (during extract or from [Notion Queue](/user-guide/notion-queue)), check:
 
 1. Open your [Database Profile](/user-guide/databases), confirm the Integration Token and Database URL, then click `Test Connection` — fix any red status before you extract or queue an upload. See also [Notion Prerequisite](/database/notion-prerequisite) and [Test Connection shows a red status](#test-connection-shows-a-red-status).
-2. The Notion database title (key) column is named `Shot ID` and uses Notion’s **Title** property type. **Shot Data** will not create that column. Typical messages:
+2. The Notion database title (key) column is named `Shot ID` and uses Notion’s `Title` property type. **Shot Data** will not create that column. Typical messages:
    - `Could not parse a Notion database ID from the URL.`
    - `Notion database must have a title property named "Shot ID". Use the Shot Data Notion template, or rename the title column to "Shot ID".`
    - `Notion database column "Shot ID" exists but is not the title (key) property. Rename the database title column to "Shot ID".`
@@ -168,7 +168,7 @@ For Notion’s current limits, see their [request limits documentation](https://
 
 ## My CSV extract does not appear in Notion Queue
 
-Only **Notion** extracts are listed in [Notion Queue](/user-guide/notion-queue). CSV extracts are local only. Use `Notion` or `Notion (No Upload)` as the Extraction Format when you want Queue support.
+Only Notion extracts are listed in [Notion Queue](/user-guide/notion-queue). CSV extracts are local only. Use `Notion` or `Notion (No Upload)` as the Extraction Format when you want Queue support.
 
 ## Install Location Warning
 
@@ -188,14 +188,14 @@ See also [Configurations](/user-guide/configurations).
 
 The orange `Changed` badge means the active non-default configuration has unsaved edits compared with its saved preset.
 
-- Press `Update Active Configuration` (++cmd+s++) to save, **or**
+- Press `Update Active Configuration` (++cmd+s++) to save, or
 - Discard changes from the Configurations panel or menu (++cmd+z++)
 
 Extractions still use your current in-memory settings even when `Changed` is visible — the badge is a reminder to save the preset if you want those settings kept for next time.
 
 ## Notifications do not appear
 
-Under General → Notifications:
+Under `General` → `Notifications`:
 
 1. Confirm `Notification Frequency` is not set to `Never`.
 2. Press `Open macOS Notification Settings` and allow notifications for **Shot Data**.
@@ -206,13 +206,13 @@ Under General → Notifications:
 
 ## Dock progress ring does not show
 
-Enable `Show Progress on Dock Icon` under General → Notifications. Progress appears only while an extraction (or upload) is running.
+Enable `Show Progress on Dock Icon` under `General` → `Notifications`. Progress appears only while an extraction (or upload) is running.
 
 ## Clean Cache — when should I use it?
 
 `File` → `Show Cache` reveals the temporary FCPXML staging folder. `File` → `Clean Cache` (++cmd+k++) empties that folder only.
 
-Use Clean Cache if staging files have accumulated after many Final Cut Pro drags or text clippings. It does **not** delete preferences, Configurations, Database Profiles, Logs, or your export folder.
+Use Clean Cache if staging files have accumulated after many Final Cut Pro drags or text clippings. It does not delete preferences, Configurations, Database Profiles, Logs, or your export folder.
 
 Clean Cache is disabled while an extraction is in progress. Wait until the run finishes, then clean.
 
@@ -237,7 +237,7 @@ Option-click `Open Notion Database` on the [Extract](/user-guide/extract) comple
 
 Set a valid [Export Folder](#failed-to-extract-completely-please-select-a-valid-export-folder) and a non-empty [Scene Number](#scene-number-must-not-be-empty) first. Drop onto Extract (or the Dock icon), or use `Choose File` / `File → Open…`. Finder text clippings are accepted only when they contain FCPXML content, and only one timeline is processed per action.
 
-If nothing happens, try File → Export XML from Final Cut Pro and open the `.fcpxml` / `.fcpxmld` file instead.
+If nothing happens, try `File` → `Export XML` from Final Cut Pro and open the `.fcpxml` / `.fcpxmld` file instead.
 
 ## Library folders failed to initialise
 
@@ -247,4 +247,4 @@ If the alert persists, contact support with a description of your macOS version 
 
 ## Shot Data does not appear under Files and Folders privacy
 
-Sandboxed open-panel grants often do **not** list the app under System Settings → Privacy & Security → Files and Folders. That is normal. Access comes from the folders you choose in **Shot Data** (export folder, media folder, or a Final Cut Pro library), not from a Full Disk Access toggle.
+Sandboxed open-panel grants often do not list the app under `System Settings` → `Privacy & Security` → Files and Folders. That is normal. Access comes from the folders you choose in **Shot Data** (export folder, media folder, or a Final Cut Pro library), not from a Full Disk Access toggle.

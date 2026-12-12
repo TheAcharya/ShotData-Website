@@ -26,7 +26,7 @@ If you are familiar with Final Cut Pro’s [Smart Collections](https://support.a
 
 One feature that sets Notion apart from other databases (for example Airtable) is that every entry or record is its own editable page. The record you enter into your database can be opened as its own Notion page, where you can layer or add in any information or [blocks](https://www.youtube.com/watch?v=BZnR2Ml17sc) you want.
 
-That page model suits a **shot list** particularly well: each shot can carry its still image, optional icon, and further notes or references on the same page, while the database view stays filterable and sortable for the whole production.
+That page model suits a shot list particularly well: each shot can carry its still image, optional icon, and further notes or references on the same page, while the database view stays filterable and sortable for the whole production.
 
 ## Why Notion for Shot Data?
 
