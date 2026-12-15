@@ -31,7 +31,7 @@ Shot Data's Mac App Store Page
 
 ## Onboarding
 
-It is imperative to review Shot Data’s Onboarding information and instructions to familiarise yourself with its key features and perform necessary initial steps before using the application.
+It is imperative to review **Shot Data**’s Onboarding information and instructions to familiarise yourself with its key features and perform necessary initial steps before using the application.
 
 ![](/assets/sd-onboarding.gif)
 /// caption
@@ -42,4 +42,4 @@ Shot Data's Onboarding Screen
 
 As **Shot Data** is distributed through the Mac App Store, you can uninstall it the same way as any other Mac App Store application. Simply locate **Shot Data** in your `Applications` folder, then drag its icon to the Trash, or right-click the icon and select Move to Trash.
 
-Should you wish to remove any residual application data, caches, or preference files that may remain afterwards, you may find a third-party uninstaller helpful. Two well-regarded options are [Pearcleaner](https://github.com/alienator88/Pearcleaner), a free and open-source uninstaller, and [AppCleaner](https://freemacsoft.net/appcleaner/), a free, long-established utility. Either of these can scan for and remove any leftover files associated with Shot Data beyond the standard uninstall process.
+Should you wish to remove any residual application data, caches, or preference files that may remain afterwards, you may find a third-party uninstaller helpful. Two well-regarded options are [Pearcleaner](https://github.com/alienator88/Pearcleaner), a free and open-source uninstaller, and [AppCleaner](https://freemacsoft.net/appcleaner/), a free, long-established utility. Either of these can scan for and remove any leftover files associated with **Shot Data** beyond the standard uninstall process.
