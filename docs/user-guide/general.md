@@ -4,7 +4,7 @@ icon: octicons/gear-24
 ---
 # General Settings
 
-![](/assets/sd-general-settings.png)
+![General Settings](/assets/sd-general-settings.png)
 /// caption
 General Settings
 ///
@@ -63,7 +63,7 @@ By <span class="md-badge">Default</span>, Scene Number is `1`.
 
 ### Notion Icon
 
-![](/assets/sd-general-settings-emoji-picker.png)
+![Emoji Picker](/assets/sd-general-settings-emoji-picker.png)
 /// caption
 Emoji Picker
 ///
@@ -78,7 +78,7 @@ Checking `Ask for Upload Confirmation` pauses extract-and-upload after planning,
 
 By <span class="md-badge">Default</span>, confirmation is off. This option only applies when Extraction Format is a database profile that uploads.
 
-![](/assets/sd-general-settings-upload-confirmation.png)
+![Upload Confirmation](/assets/sd-general-settings-upload-confirmation.png)
 /// caption
 Upload Confirmation
 ///
@@ -87,7 +87,7 @@ Upload Confirmation
 
 ## Notifications
 
-![](/assets/sd-general-settings-notifications.png)
+![Notification Settings](/assets/sd-general-settings-notifications.png)
 /// caption
 Notification Settings
 ///
@@ -111,7 +111,7 @@ By <span class="md-badge">Default</span>, a progress indicator is shown on **Sho
 
 ### Open macOS Notification Settings
 
-![](/assets/sd-general-settings-notifications_macOS.png)
+![macOS Notification Settings](/assets/sd-general-settings-notifications_macOS.png)
 /// caption
 macOS Notification Settings
 ///

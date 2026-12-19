@@ -14,7 +14,7 @@ social:
 
 ## Configuration Setup
 
-![](/assets/sd-notion-queue-in-action-01.gif)
+![Create Notion Profile](/assets/sd-notion-queue-in-action-01.gif)
 /// caption
 Create Notion Profile
 ///
